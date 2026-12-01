@@ -1,3 +1,9 @@
+new stuff
+tking out asyncstorage code
+useTodos custom hook, useReducer todo in-memory todo state 
+added actions to add, toggle and emove todoskies.
+
+old  stuff
 Todo task plus some extra shenaniganz
 
 used the following to add a custom font for the heading:
